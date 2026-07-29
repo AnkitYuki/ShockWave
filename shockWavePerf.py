@@ -275,11 +275,13 @@ if __name__ == "__main__":
     batch_time = datetime.now().strftime("%Y-%m-%dT%H%M")
     batch_prefix = f"{args.prefix}-{batch_time}"
 
-    concurrency_levels = []
-    current_c = 4
-    while current_c <= args.max_concurrency:
-        concurrency_levels.append(current_c)
-        current_c *= 2 
+#    concurrency_levels = []
+#    current_c = 4
+#    while current_c <= args.max_concurrency:
+#        concurrency_levels.append(current_c)
+#        current_c *= 2 
+    concurrency_levels = [32, 64, 128, 256, 512, 768, 1024, 1536, 2048]
+#    concurrency_levels = [768, 1024]
 
     if taskType == "LanguageTranslation":
         promptList = load_translation_dataset(TRANSLATION_DATA_SET)

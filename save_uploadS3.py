@@ -45,10 +45,10 @@ def upload_results_to_s3(filetype, file):
 
 def main():
 
-    upload_results_to_s3("insights", "vllm-xeon6-p-2026-03-05T2051/vllm-xeon6-p-2026-03-05T2051_insights.csv")
-    upload_results_to_s3("metadata", "vllm-xeon6-p-2026-03-05T2051/vllm-xeon6-p-2026-03-05T2051_metadata.json")
-    upload_results_to_s3("averages", "vllm-xeon6-p-2026-03-05T2051/vllm-xeon6-p-2026-03-05T2051_averaged.csv")
-    upload_results_to_s3("runs", "vllm-xeon6-p-2026-03-05T2051/vllm-xeon6-p-2026-03-05T2051-1_rundata.csv")
+    upload_results_to_s3("insights", "cw-xeon6-p-2026-07-28T2016/cw-xeon6-p-2026-07-28T2016_insights.csv")
+    upload_results_to_s3("metadata", "cw-xeon6-p-2026-07-28T2016/cw-xeon6-p-2026-07-28T2016_metadata.json")
+    upload_results_to_s3("averages", "cw-xeon6-p-2026-07-28T2016/cw-xeon6-p-2026-07-28T2016_averaged.csv")
+    upload_results_to_s3("runs", "cw-xeon6-p-2026-07-28T2016-1/cw-xeon6-p-2026-07-28T2016-1_rundata.csv")
 #    upload_results_to_s3("temp", "vllm-xeon6-p-2026-03-05T2051/vllm-xeon6-p-2026-03-05T2051-1_concurrency_4.json")
 #    upload_results_to_s3("temp", "vllm-xeon6-p-2026-03-05T2051/vllm-xeon6-p-2026-03-05T2051-1_concurrency_8.json")
 

@@ -1,0 +1,4 @@
+concurrency,rps,scaling_efficiency,ttft_avg_ms,sla_violation_flag,tokens_per_watt,rps_std_pct,unstable_flag,optimal_concurrency_by_efficiency,knee_concurrency,projected_breaking_point,rps_mean
+768,8.75047735703785,1.0,10942.50199615261,1,0,,0,,,,
+1024,9.59481710252225,1.0964907068533023,16697.532171155784,1,0,0.0964907068533023,0,,,,
+GLOBAL_SUMMARY,,,,,,,,,768.0,,9.17264722978005

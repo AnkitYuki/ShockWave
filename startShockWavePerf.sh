@@ -9,10 +9,10 @@
 # -----------------------------
 
 RUNS=1
-MAX_CONCURRENCY=1024
+MAX_CONCURRENCY=2048
 TASK_TYPE=LanguageTranslation
-PREFIX=vllm-xeon6-p
-MOCK_RUN=yes
+PREFIX=cw-ngpu-p
+MOCK_RUN=no
 CONFIG_FILE=shockWave.conf
 
 # -----------------------------
